@@ -115,20 +115,6 @@ The `input_filter()` function is also importable independently for Layer 1 testi
 - **[HuggingFace Transformers](https://huggingface.co/docs/transformers/)** – DistilBERT fine-tuning via `Trainer` API  
 - **[scikit-learn](https://scikit-learn.org/)** – `CalibratedClassifierCV` (isotonic calibration), metrics
 
----
-
-## Submission Checklist
-
-- [x] `part1.ipynb` – Baseline classifier  
-- [x] `part2.ipynb` – Bias audit  
-- [x] `part3.ipynb` – Adversarial attacks  
-- [x] `part4.ipynb` – Mitigation techniques  
-- [x] `part5.ipynb` – Guardrail pipeline  
-- [x] `pipeline.py` – `ModerationPipeline` class with `.predict()` and `.predict_batch()`  
-- [x] `requirements.txt` – Pinned dependencies  
-- [x] `README.md` – This file  
-- [x] `.gitignore` – Excludes `*.csv`, `*.pt`, `*.bin`, `saved_model/`  
-
 
 ---
 
