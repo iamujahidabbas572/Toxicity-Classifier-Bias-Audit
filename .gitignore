@@ -1,0 +1,42 @@
+# ============================================================
+# Assignment 2 – .gitignore
+# ============================================================
+
+# ---- Dataset files (too large for GitHub) ----
+*.csv
+*.tsv
+
+# ---- Model checkpoints / weights ----
+*.pt
+*.pth
+*.bin
+*.safetensors
+saved_model/
+best_mitigated_model/
+rw_model/
+os_model/
+part1_model/
+*_model/
+checkpoint-*/
+
+# ---- Kaggle working dirs ----
+/kaggle/
+
+# ---- Python cache ----
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+
+# ---- Environment ----
+.env
+venv/
+env/
+.venv/
+
+# ---- OS artefacts ----
+.DS_Store
+Thumbs.db
+
+# ---- Temp analysis scripts (not part of submission) ----
+analyze_notebooks.py
