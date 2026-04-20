@@ -46,8 +46,6 @@ The standalone moderation pipeline class lives in **`pipeline.py`**.
 ├── .gitignore           # Excludes datasets & model checkpoints
 └── README.md
 ```
-
-> **Not included (too large for GitHub):** dataset CSV files and trained model checkpoints.  
 > See `.gitignore` for the full exclusion list.
 
 ---
